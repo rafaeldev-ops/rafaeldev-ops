@@ -44,4 +44,4 @@ Python, FastAPI, PostgreSQL, Redis, Docker, GitHub Actions, Nginx e Linux.
 
 ### Antes da segurança
 
-Joguei Overwatch 2 profissionalmente e representei o Brasil na Esports World Cup, em Riade, em 2024 e 2025.
+Joguei Overwatch 2 profissionalmente e representei o Brasil na Esports World Cup, em Riade, em 2024 e 2025, onde coloquei em prática o meu Inglês C1.
