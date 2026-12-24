@@ -34,8 +34,7 @@ Problemas reais que ele me fez resolver:
 
 - **Backend:** Python, FastAPI, PostgreSQL, Redis
 - **Segurança:** Bandit, pip-audit, Trivy, Wireshark, Nmap
-- **Infraestrutura:** Docker, GitHub Actions, Nginx, Linux (curso oficial Red Hat RH134)
-- **Estudando agora:** LPIC-1, depois AWS
+- **Infraestrutura:** Docker, GitHub Actions, Nginx, Linux
 
 ## Antes da segurança
 
